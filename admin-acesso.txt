@@ -1,0 +1,14 @@
+PAINEL ADMIN - ESPACO LELO
+
+URL:
+/admin
+
+Usuario:
+admin
+
+Senha:
+EspacoLelo@2026
+
+Observacao:
+Se quiser alterar essas credenciais, configure as variaveis de ambiente:
+ADMIN_USERNAME e ADMIN_PASSWORD

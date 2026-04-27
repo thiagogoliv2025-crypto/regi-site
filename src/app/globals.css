@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f5f1ea;
+  --foreground: #2f2a28;
+  --sand: #f5f1ea;
+  --sand-deep: #ebe3d7;
+  --ink: #2f2a28;
+  --ink-soft: #68615d;
+  --line: #d4c9bc;
+  --accent: #7b5a4d;
+  --earth: #cdb29c;
+  --sage: #8d9f91;
+  --mist: #dbe4de;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-playfair), serif;
+  letter-spacing: -0.02em;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
